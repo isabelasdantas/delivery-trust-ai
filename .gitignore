@@ -1,0 +1,13 @@
+# segredos
+.env
+# ambiente virtual e caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# dados brutos do governo (grandes demais para o git)
+data/raw/*
+!data/raw/.gitkeep
+# banco local
+*.db

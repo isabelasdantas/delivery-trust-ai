@@ -1,0 +1,6 @@
+pandas
+pytest
+python-dotenv
+openai        # SDK compatível com Gemini e Groq
+pydantic
+streamlit
