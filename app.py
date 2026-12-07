@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 import streamlit as st
+import streamlit.components.v1 as components
 
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "src"))
@@ -76,6 +77,9 @@ header[data-testid="stHeader"], footer, [data-testid="stSidebarCollapsedControl"
   margin: 24px auto; padding: 18px 16px 0 !important; height: min(860px, calc(100vh - 48px));
   overflow-y: auto; scrollbar-width: none;}}
 .block-container [data-testid="stVerticalBlock"] {{gap: 12px;}}
+/* o Streamlit põe margem negativa embaixo de cada markdown: zerar para os cartões não se sobreporem */
+.block-container [data-testid="stMarkdownContainer"] {{margin-bottom: 0 !important;}}
+.block-container [data-testid="stMarkdownContainer"] p {{margin: 0;}}
 /* elementos do desenho */
 .topo {{display: flex; align-items: center; gap: 12px; height: 40px; pointer-events: none;}}
 .topo h1 {{font-size: 18px !important; font-weight: 700; margin: 0; padding: 0; line-height: 1.2;}}
@@ -170,8 +174,8 @@ def cliente_llm(demo: bool):
 
 con = conexao()
 estado = st.session_state
-for k, v in {"tela": "pedidos", "pedido_id": None, "resultado": None, "analises_ao_vivo": 0,
-             "cliente": "C02"}.items():
+for k, v in {"tela": "pedidos", "pedido_id": None, "conversas": {}, "analises_ao_vivo": 0,
+             "cliente": "C02", "rolar": False}.items():
     estado.setdefault(k, v)
 cliente_id = estado.cliente
 
@@ -180,7 +184,6 @@ def ir(tela, pedido_id=None):
     estado.tela = tela
     if pedido_id:
         estado.pedido_id = pedido_id
-    estado.resultado = None
 
 
 def so_na_demo():
@@ -213,6 +216,23 @@ def tela_pedidos():
         st.markdown(cartao_restaurante(banco.buscar_pedido(con, pid, cliente_id)), unsafe_allow_html=True)
         st.button(f"Abrir pedido {pid}", key=f"ver_{pid}", on_click=ir, args=("pedido", pid),
                   use_container_width=True)
+    sobre_a_demo()
+
+
+def sobre_a_demo():
+    with st.expander("Sobre esta demo"):
+        st.write("Protótipo de estudo: um agente de IA que explica cobranças de delivery. "
+                 "O LLM entende e explica; **todas as contas são feitas por código**.")
+        clientes = {r["id"]: r["nome"] for r in con.execute("SELECT * FROM clientes")}
+        escolhido = st.selectbox("Entrar como (cliente de teste)", list(clientes),
+                                 index=list(clientes).index(estado.cliente),
+                                 format_func=lambda c: f"{clientes[c]} ({c})")
+        if escolhido != estado.cliente:  # trocar de cliente volta para a lista: a sessão define o que cada um vê
+            estado.cliente, estado.pedido_id = escolhido, None
+            ir("pedidos")
+            st.rerun()
+        st.caption("Modo: demonstração (respostas salvas)" if modo_demo() else
+                   f"Modo: ao vivo · {LIMITE_AO_VIVO - estado.analises_ao_vivo} análises restantes")
 
 
 def tela_pedido():
@@ -283,7 +303,9 @@ def analisar_pergunta(p, texto):
         try:
             llm = cliente_llm(modo_demo())
             antes = llm.chamadas_reais
-            estado.resultado = (texto, analisar(texto, p.id, cliente_id, llm, con))
+            r = analisar(texto, p.id, cliente_id, llm, con)
+            estado.conversas.setdefault(p.id, []).append((texto, r))
+            estado.rolar = True  # leva a tela até a resposta nova
             estado.analises_ao_vivo += llm.chamadas_reais > antes
         except RespostaForaDoCache:
             st.info("No modo demonstração só funciona a dúvida de exemplo deste pedido (o botão acima).")
@@ -309,51 +331,42 @@ def tela_timtim():
     topo("Tim-Tim", f"Pedido #{p.id} · {p.restaurante}", avatar=True, voltar="pedido")
     exemplo = con.execute("SELECT reclamacao FROM cenarios WHERE pedido_id = ?", (p.id,)).fetchone()
 
-    if estado.resultado:
-        pergunta, r = estado.resultado
+    st.markdown('<div class="balao-timtim">Oi! Sou o Tim-Tim. Me conte o que não bateu na conta deste '
+                'pedido que eu confiro tim-tim por tim-tim.</div>', unsafe_allow_html=True)
+    conversa = estado.conversas.get(p.id, [])
+    for pergunta, r in conversa:
         rotulo, fundo, cor = STATUS.get(r.status, STATUS["inconclusivo"])
         conta, regra = conta_e_regra(p, r)
         nota = {"possivel_divergencia": "Encaminhei para revisão humana com todos os detalhes.",
-                "inconclusivo": "Faltam dados para concluir com segurança. Encaminhei para revisão humana."
-                }.get(r.status, "")
-        if regra:
+                "inconclusivo": "Não consegui confirmar isso pela cobrança deste pedido. "
+                                "Encaminhei para atendimento humano."}.get(r.status, "")
+        if regra and r.status != "inconclusivo":
             nota = (nota + " " if nota else "") + f"Regra usada: {regra}."
-        st.markdown(f"""<div class="balao-cliente">{e(pergunta)}</div>
-            <div class="cartao"><span class="selo" style="background:{fundo};color:{cor}">{rotulo}</span>
+        st.markdown(f"""<div class="balao-cliente">{e(pergunta)}</div>""", unsafe_allow_html=True)
+        st.markdown(f"""<div class="cartao"><span class="selo" style="background:{fundo};color:{cor}">{rotulo}</span>
             <p style="margin:10px 0 0;font-size:15px;line-height:1.5">{e(r.explicacao)}</p>
-            {conta}<div class="nota">{e(nota)}</div></div>""", unsafe_allow_html=True)
+            {conta}{f'<div class="nota">{e(nota)}</div>' if nota else ''}</div>""", unsafe_allow_html=True)
         with st.expander("Como o Tim-Tim conferiu"):
             st.markdown('<div class="trilha">' + " → ".join(e(x["ferramenta"]) for x in r.passos) + "</div>",
                         unsafe_allow_html=True)
             st.caption(f"{r.chamadas_llm} chamadas ao LLM · nenhum valor foi calculado pela IA.")
             for i, passo in enumerate(r.passos, 1):
                 st.markdown(f"**{i}. `{passo['ferramenta']}`**")
-                st.code(json.dumps(passo["resultado"], ensure_ascii=False, indent=1), language="json", wrap_lines=True)
-    else:
-        st.markdown('<div class="balao-timtim">Oi! Sou o Tim-Tim. Me conte o que não bateu na conta deste '
-                    'pedido que eu confiro tim-tim por tim-tim.</div>', unsafe_allow_html=True)
-        if exemplo:
-            if st.button(exemplo[0], key="sugestao", use_container_width=True):
-                analisar_pergunta(p, exemplo[0])
+                st.code(json.dumps(passo["resultado"], ensure_ascii=False, indent=1), language="json",
+                        wrap_lines=True)
+    if not conversa and exemplo:
+        if st.button(exemplo[0], key="sugestao", use_container_width=True):
+            analisar_pergunta(p, exemplo[0])
 
     st.markdown('<div class="aviso">Protótipo independente · dados fictícios</div>', unsafe_allow_html=True)
 
 
 {"pedidos": tela_pedidos, "pedido": tela_pedido, "timtim": tela_timtim}[estado.tela]()
 
-with st.expander("Sobre esta demo"):
-    st.write("Protótipo de estudo: um agente de IA que explica cobranças de delivery. "
-             "O LLM entende e explica; **todas as contas são feitas por código**.")
-    clientes = {r["id"]: r["nome"] for r in con.execute("SELECT * FROM clientes")}
-    escolhido = st.selectbox("Entrar como (cliente de teste)", list(clientes),
-                             index=list(clientes).index(estado.cliente),
-                             format_func=lambda c: f"{clientes[c]} ({c})")
-    if escolhido != estado.cliente:  # trocar de cliente volta para a lista: a sessão define o que cada um vê
-        estado.cliente, estado.pedido_id = escolhido, None
-        ir("pedidos")
-        st.rerun()
-    st.caption("Modo: demonstração (respostas salvas)" if modo_demo() else
-               f"Modo: ao vivo · {LIMITE_AO_VIVO - estado.analises_ao_vivo} análises restantes")
+if estado.rolar:
+    estado.rolar = False
+    components.html("<script>setTimeout(() => { const t = window.parent.document.querySelector('.block-container');"
+                    " if (t) t.scrollTo({top: t.scrollHeight, behavior: 'smooth'}); }, 300);</script>", height=0)
 
 # ---------------- barra de 5 abas, fixa embaixo (como na ideia D) ----------------
 ativa = "timtim" if estado.tela == "timtim" else "pedidos"

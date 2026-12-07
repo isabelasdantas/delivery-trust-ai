@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"No seu pedido P02, a taxa de serviço de R$ 1,99 foi cobrada conforme a regra vigente em 2026-11-21, que determina o valor de R$ 1,99 por pedido. O total cobrado foi de R$ 41,98, valor que confere corretamente com os itens e as taxas aplicadas.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sfqQynICqgzrQwvjoKmfwUh7HfdvCr3Du02H7WwczLauQiq276ApntjVCfzL/HY5jfO8M8sc0eyimef5NK+CAq8/ySa5VVGITMcM0Vq78TV/x5PB8IEC0QETSlzmdsVVwTreSm5oiINqq/A4RuMcU/pxHKZiXMg/Bb9zpr8y8rRYLXC9ZSIch3qeJIVI2+YTzggtAOernHjXAPjTU="
+   }
+  }
+ },
+ "tokens_entrada": 1656,
+ "tokens_saida": 98
+}
