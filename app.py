@@ -9,6 +9,7 @@ Modos:
   perguntas novas não.
 """
 import json
+import html
 import os
 import sqlite3
 import sys
@@ -31,6 +32,10 @@ from delivery_trust import banco  # noqa: E402
 from delivery_trust.agente import analisar  # noqa: E402
 from delivery_trust.llm import ClienteLLM, RespostaForaDoCache  # noqa: E402
 from delivery_trust.regras import reais, subtotal_centavos  # noqa: E402
+
+# Todo texto que vem do cliente, da IA ou do banco passa por aqui antes de virar HTML
+# (unsafe_allow_html): assim ninguém consegue injetar tags ou scripts na página.
+esc = html.escape
 
 LIMITE_AO_VIVO = 10  # análises novas por sessão no modo ao vivo
 STATUS = {
@@ -124,8 +129,8 @@ def tela_pedidos():
     for (pid,) in pedidos:
         p = banco.buscar_pedido(con, pid, cliente_id)
         situacao = "Cancelado" if p.status == "cancelado" else "Entregue"
-        st.markdown(f"""<div class="cartao"><b>{p.restaurante}</b><br>
-            <span style="font-size:13px;color:#57534E">{situacao} · {p.data:%d/%m} · Pedido #{p.id}</span>
+        st.markdown(f"""<div class="cartao"><b>{esc(p.restaurante)}</b><br>
+            <span style="font-size:13px;color:#57534E">{situacao} · {p.data:%d/%m} · Pedido #{esc(p.id)}</span>
             <div class="linha total"><span>Total</span><span>{reais(p.total_cobrado_centavos)}</span></div>
             </div>""", unsafe_allow_html=True)
         st.button("Ver pedido", key=f"ver_{pid}", on_click=ir, args=("pedido", pid), use_container_width=True)
@@ -136,13 +141,13 @@ def tela_pedido():
     st.button("← Pedidos", on_click=ir, args=("pedidos",))
     st.markdown(f"## Pedido #{p.id}")
     linhas = "".join(
-        f'<div class="linha"><span>{i.quantidade}× {i.nome}{"" if i.entregue else " (não entregue)"}</span>'
+        f'<div class="linha"><span>{i.quantidade}× {esc(i.nome)}{"" if i.entregue else " (não entregue)"}</span>'
         f'<span>{reais(i.quantidade * i.preco_unitario_centavos)}</span></div>' for i in p.itens)
     taxa = lambda v: reais(v) if v is not None else "—"  # noqa: E731
-    cupom = f'<div class="linha"><span>Cupom {p.cupom}</span><span>− {reais(p.desconto_centavos)}</span></div>' \
+    cupom = f'<div class="linha"><span>Cupom {esc(p.cupom)}</span><span>− {reais(p.desconto_centavos)}</span></div>' \
         if p.cupom else ""
-    st.markdown(f"""<div class="cartao"><b>{p.restaurante}</b><br>
-        <span style="font-size:13px;color:#57534E">{p.status.capitalize()} · {p.data:%d/%m/%Y}</span></div>
+    st.markdown(f"""<div class="cartao"><b>{esc(p.restaurante)}</b><br>
+        <span style="font-size:13px;color:#57534E">{esc(p.status.capitalize())} · {p.data:%d/%m/%Y}</span></div>
         <div class="cartao">{linhas}
         <div class="linha" style="color:#57534E"><span>Taxa de entrega</span><span>{taxa(p.taxa_entrega_centavos)}</span></div>
         <div class="linha" style="color:#57534E"><span>Taxa de serviço</span><span>{taxa(p.taxa_servico_centavos)}</span></div>
@@ -156,7 +161,7 @@ def tela_pedido():
 def tela_timtim():
     p = banco.buscar_pedido(con, estado.pedido_id, cliente_id)
     st.button("← Voltar ao pedido", on_click=ir, args=("pedido",))
-    st.markdown(f"## Tim-Tim\n<span style='font-size:13px;color:#57534E'>Pedido #{p.id} · {p.restaurante} · "
+    st.markdown(f"## Tim-Tim\n<span style='font-size:13px;color:#57534E'>Pedido #{esc(p.id)} · {esc(p.restaurante)} · "
                 f"{reais(p.total_cobrado_centavos)}</span>", unsafe_allow_html=True)
     exemplo = con.execute("SELECT reclamacao FROM cenarios WHERE pedido_id = ?", (p.id,)).fetchone()
     texto = st.text_area("Qual é a sua dúvida sobre a cobrança?", value=exemplo[0] if exemplo else "",
@@ -185,13 +190,13 @@ def tela_timtim():
     if estado.resultado:
         pergunta, r = estado.resultado
         rotulo, fundo, cor, nota = STATUS.get(r.status, STATUS["inconclusivo"])
-        st.markdown(f"""<div class="balao">{pergunta}</div>
+        st.markdown(f"""<div class="balao">{esc(pergunta)}</div>
             <div class="cartao"><span class="selo" style="background:{fundo};color:{cor}">{rotulo}</span>
-            <p style="margin:10px 0 6px;font-size:15px;line-height:1.5">{r.explicacao}</p>
+            <p style="margin:10px 0 6px;font-size:15px;line-height:1.5">{esc(r.explicacao)}</p>
             <span style="font-size:12px;color:#57534E">{nota}</span></div>""", unsafe_allow_html=True)
         with st.expander(f"Como o Tim-Tim conferiu ({len(r.passos)} ferramentas · {r.chamadas_llm} chamadas ao LLM)"):
             for i, passo in enumerate(r.passos, 1):
-                st.markdown(f"**{i}. `{passo['ferramenta']}`** <span class='mono'>{passo['argumentos']}</span>",
+                st.markdown(f"**{i}. `{esc(passo['ferramenta'])}`** <span class='mono'>{esc(str(passo['argumentos']))}</span>",
                             unsafe_allow_html=True)
                 st.code(json.dumps(passo["resultado"], ensure_ascii=False, indent=1), language="json")
             st.caption("Nenhum valor foi calculado pela IA: as contas vêm das regras em Python.")

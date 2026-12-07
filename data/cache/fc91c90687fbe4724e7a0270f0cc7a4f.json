@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"No seu pedido P10, o cupom BEMVINDO10 deveria ter dado um desconto de R$ 8,00, mas o valor cobrado foi R$ 89,98 sem o abatimento. Conforme nossa política de cupons, cupons válidos que não foram aplicados devem ser encaminhados para revisão. Por isso, encaminhamos o seu caso para a nossa equipe humana analisar.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3tpXcj19qMoNgadPLKbldAMuY5uP6csY02tCM0Rxg236nvH13krlkyNHkE9SZ9AdUfvhzDvcjyVQrjAcyEqATTqbOtdOK4E+REs/rraDY5hDgoggkShN+wkvGEccnTgp8MQEuzMR1qmLfySyeINgRcV/al+9pMnjk06qHoVOj6Y7ctRs1FSrsNGMg9Q7/yxkL9527WU2X8b/03eNpc="
+   }
+  }
+ },
+ "tokens_entrada": 1794,
+ "tokens_saida": 108
+}

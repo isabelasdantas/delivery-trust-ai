@@ -1,0 +1,22 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_9775477341267260114",
+    "function": {
+     "arguments": "{\"tema\":\"clube\",\"data\":\"2026-11-15\"}",
+     "name": "consultar_politica"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqQBCqEBAVjVB3thlHzvaO2KM78g8hS5CWvMQegLGZ1L2jA9rQf/YD3XO0hDJQBXUc/ALO++y8G/DKhOAz9ySHInU3oAsN4RcoTZNygEKo3kKmUkCiVaMshGC2k1085c3GOnbL5tFqK9BQ19Du3hUX/D4Q7eetVVm67wWSbRBVI1odU/nzgL8R2mJLrAUs+v8s77MnAFCiwsd3AvzGIhkFeboSNp3Hk="
+     }
+    }
+   }
+  ]
+ },
+ "tokens_entrada": 1622,
+ "tokens_saida": 34
+}

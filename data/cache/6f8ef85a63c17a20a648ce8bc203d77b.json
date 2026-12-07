@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"inconclusivo\", \"explicacao\": \"Não foi possível concluir a conferência da cobrança do pedido P14 porque o pedido não possui o detalhamento completo das taxas aplicadas. Por isso, a análise ficou inconclusiva.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3ubaV81SI2sGnofGWDsdrxXfRmYvVJjnMM8/gc1x0EDegB9gL1Dyo+uGtKAqeO7x+zwL9k/CMMcZJzUnzu9QwUJXTn6gipI1qIQH9yptK4jay5Qrsr5TZgawZdEFvQq85hH2+tBPXNmi7E59Npi9uY46CowoKP0Oe+uDeDbGSwmswx/IRghqTsRjvfoQb9MeZRf36+RdhLSzm04Gp4="
+   }
+  }
+ },
+ "tokens_entrada": 1420,
+ "tokens_saida": 55
+}

@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Parece que a sobremesa no valor de R$ 12,90 foi cobrada no total de R$ 62,78, mas consta como não entregue no pedido P11. Pode ter havido uma divergência e seu caso foi encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3tgKFJ/oPReB87LUcZUF1WouN9JSlW7DfKz5HuJ58Qi0CXJkzhYc/SBFO6CsMtI6UfSQvlWGcR9td+dbh/bsR0xkpjvBW6RY5eFeFwBKGFmwqKygzxeM79uLBw7+mQkMJXYOc5szWru/I2S+lcFxUR1hq87KNRw+7/A8sMREWRQ/cOVxxC51czux1WqCyaVaR6qXU4LgB37wVvPZQ=="
+   }
+  }
+ },
+ "tokens_entrada": 1511,
+ "tokens_saida": 79
+}

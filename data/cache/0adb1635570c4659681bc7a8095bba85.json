@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"Sim, o frete grátis do Clube foi aplicado corretamente neste pedido, pois o subtotal de R$ 62,00 atingiu o mínimo exigido de R$ 50,00 pela política do Clube v2. A taxa de entrega cobrada foi de R$ 0,00, resultando em um total cobrado de R$ 63,99 com a taxa de serviço.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3tmQSBI+JqJ5JJedNWsN+h/+2PTrSblCEBerhjTdNkT0o5CxqnZvJdbH9mdsACnROtg/Ss/1FBy0w8JzYdZCp1SbiBf7CYPPO0SLx9K1/K/ojmOPVtvijVBP1oo6MqQTJh8ea/wYJvMjasSdkUpbQ/x5DrBrmzchS6EKHJPJ6E+dP0SGERkY12f7nzVluNKoC+5LTqSuRiGUfnoy24="
+   }
+  }
+ },
+ "tokens_entrada": 1850,
+ "tokens_saida": 104
+}

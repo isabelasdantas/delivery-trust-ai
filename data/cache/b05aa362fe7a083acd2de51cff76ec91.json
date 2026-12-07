@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"No pedido P08, o total cobrado foi de R$ 69,98, incluindo a taxa de entrega de R$ 7,99. Conforme a política do Clube vigente em 2026-11-18, o frete grátis é concedido apenas para assinantes com plano ativo na data do pedido, o que não foi verificado para sua conta.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3snIQmnzg2r2XTzcPr+RHL7CT/kRBHNG/M72Ayv7voEcsnOzofAn0c9FQ6h0Qd9lqDt2yn7BjF7GoAbwlLN26eyltSQvnZDoH+qv8BdBScmEo22QltMU5nQ6Jq25Z8s0Zpy3+y+esKx2BM79w0w6IJJgJUuSMWdw7ssdhhfz+eMel8TgT7ZFLa//KZuhfwAicVQuJUwmQxP3bk55Q=="
+   }
+  }
+ },
+ "tokens_entrada": 1770,
+ "tokens_saida": 101
+}

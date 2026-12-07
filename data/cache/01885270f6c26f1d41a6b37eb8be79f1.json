@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"inconclusivo\", \"explicacao\": \"A sua pergunta sobre o horário de fechamento do restaurante não está relacionada a uma cobrança. No momento, posso ajudar apenas a explicar valores cobrados, taxas, cupons e reembolsos dos pedidos.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vJJxY0GZJMUgljjabFAZg0uDyEA4f5AkKnDEHJdcDdkDjafJBzpCvZ7txWaH5Og7ptzPj3fp0gKKZ4rICyBoO7Hf7lpV2JCjD89ITcbPuiw3QmRauE1Y6kwTa8aW9BNFS/dnFK5tMEt+KaCnAa9QUUu7VHsY35nQ9bt3amz365F20QcVr9eo9dHQq0AF6OvSLQkvQHE3jV1NgG+jE="
+   }
+  }
+ },
+ "tokens_entrada": 1046,
+ "tokens_saida": 57
+}

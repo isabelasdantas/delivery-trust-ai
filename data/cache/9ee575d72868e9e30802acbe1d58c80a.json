@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor total cobrado foi de R$ 55,88, que corresponde exatamente à soma dos itens (R$ 45,90), taxa de entrega (R$ 7,99) e taxa de serviço (R$ 1,99), sem aplicação de descontos ou cupons. A conferência do total não apontou divergências nos valores cobrados neste pedido.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3tlXoyaDQH8B8GfSZGKqdh0w29wiVxvgljRCROUqxplDu5vcy1TcVVUHBUxj9KAJOO5r0afjnArtw2yTLZBoiSNTfOTbNvMVVJcTxC8Asr70FvC6T2j0sNF7SNAQo8mGDW5TNYbZPbNkePZvU9lKhYXko7/sYigCjbeOHwerBPorlGw/eRdX1CbE9McTPzWkuIXnAyaee5AvZPWn8I="
+   }
+  }
+ },
+ "tokens_entrada": 1485,
+ "tokens_saida": 99
+}

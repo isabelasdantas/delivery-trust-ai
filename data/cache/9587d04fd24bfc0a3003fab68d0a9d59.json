@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Como o subtotal foi de R$ 60,00, você tinha direito ao frete grátis conforme a Política do Clube v2, que exige um valor mínimo de R$ 50,00. No entanto, a taxa de entrega de R$ 7,99 acabou sendo cobrada neste pedido. Pode ter havido uma divergência, e o seu caso foi encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3uK5Feh6GVy0ZChvbG8rvLq533RecEJfNFRXkiUGsKtqtiaBemGAahRd0N4jnERSUVynVfWP40WWiuD3D/Ko8mZGaETzJp/gmdrgWw2/tZm/NajczTpOlXrt1DlTMytc+6MLtPv+2c4x7V1M0a6rTp+JkB4OoN5t31cNVqsaF0SqXQl6FKqPq3gqDs7tm+hzI7rwrlyjzTgHUmL/Vc="
+   }
+  }
+ },
+ "tokens_entrada": 1802,
+ "tokens_saida": 106
+}

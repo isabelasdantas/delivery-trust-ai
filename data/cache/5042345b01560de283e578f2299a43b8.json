@@ -1,0 +1,38 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_8767304022357973963",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P13\"}",
+     "name": "consultar_pedido"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqQBCqEBAVjVB3ssvKtVy2WLgsjy22E3gAZOmck+c3uDK6mLQoo+Wj8UF+toF1YrCDGWvJjm3QDUVseU5VtMHMwoe96sonP/vjf9YTlVnsaaRKqXtsBfEdqo7/Y1fbH2aN3If+v7EFFePBWmjgpwPRmuqr2Z7YdsMNkBiV5Kp2+nTW9t38LqECYiIIlyq+mvNs4vz3djrq0aVQIiHFmgV4ea1IS3Fb0="
+     }
+    }
+   },
+   {
+    "id": "call_8767304022357972338",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P13\"}",
+     "name": "conferir_total"
+    },
+    "type": "function"
+   },
+   {
+    "id": "call_8767304022357974809",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P13\"}",
+     "name": "verificar_reembolso"
+    },
+    "type": "function"
+   }
+  ]
+ },
+ "tokens_entrada": 1052,
+ "tokens_saida": 66
+}

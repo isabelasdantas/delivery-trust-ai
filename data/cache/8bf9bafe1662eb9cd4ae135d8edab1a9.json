@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O preço do X-salada era R$ 32,00, mas o total cobrado foi R$ 41,98 porque foram somadas a taxa de entrega de R$ 7,99 e a taxa de serviço de R$ 1,99. Conforme a política de taxas, o preço do cardápio não inclui essas taxas adicionais.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3sbEytmVVavpjMXg/d6Euq0P6hfDSGEPjgF9BRwVAP+iQJOiLcyVCzGsiLW1daKJH0CYSuQYSC17U6LxAUXhHtRydY60igYUfninht3h22r41aXyeMJ6S2V/nxWbx58LihH+kSVhhLm/vrWz8DYB+xHHvQGRGUISyRa1dyZ8+zhnNBz2uYw9JXfVeRBYX9UIUVYyGm2tQaZWbYhCA=="
+   }
+  }
+ },
+ "tokens_entrada": 1654,
+ "tokens_saida": 96
+}

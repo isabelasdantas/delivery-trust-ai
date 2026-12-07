@@ -1,0 +1,46 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_4287260007119898510",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P07\"}",
+     "name": "consultar_pedido"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqMBCqABAVjVB3unVM/1Df5g12fFJ3PpzZ2KMX+fnAU2WA7h5nxiKKBoS2sdchglvXcB4ZmWnJwOXv0MNGio76mda3WRYSE5twn7Kk4pheA5E7ll/9LLY5WTHWtjbZnis8plW2Q1EW9Pdl6r4/S1umZVeEdLSH79tQlaOXzmiBy7daybVMcWQmuwrrkM8eYJh0xuJqW5Q2rUa67VzZtaV+vVt3w+/w=="
+     }
+    }
+   },
+   {
+    "id": "call_4287260007119900395",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P07\"}",
+     "name": "conferir_total"
+    },
+    "type": "function"
+   },
+   {
+    "id": "call_4287260007119898184",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P07\"}",
+     "name": "verificar_clube"
+    },
+    "type": "function"
+   },
+   {
+    "id": "call_4287260007119900069",
+    "function": {
+     "arguments": "{\"data\":\"2023-11-01\",\"tema\":\"clube\"}",
+     "name": "consultar_politica"
+    },
+    "type": "function"
+   }
+  ]
+ },
+ "tokens_entrada": 1060,
+ "tokens_saida": 99
+}

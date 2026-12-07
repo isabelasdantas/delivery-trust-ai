@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"inconclusivo\", \"explicacao\": \"Não foi possível encontrar os detalhes para o pedido P05. Por favor, verifique se o número do pedido está correto e tente novamente.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sZbjfv/801dynfCC9vz+0BMgA3UqYUoCnTiVJhSYq7348uvXlBqCOleS+MFXSZYE3o+PxQPeJef/UO2D3kCgjX/8HADAsqnwHZEjlD2igUFPqTE+g4JPXXkuOyCZa6O5OyxYPNyuoFynZxQoeh5hRe5QwHOoix3PBQquXaToijIB5a9xWPKMB7S32lQCaWz7U7u8uWsoZouWw5bN4="
+   }
+  }
+ },
+ "tokens_entrada": 1146,
+ "tokens_saida": 45
+}

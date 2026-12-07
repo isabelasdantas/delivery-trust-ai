@@ -1,0 +1,22 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_15058505647273565072",
+    "function": {
+     "arguments": "{\"tema\":\"reembolso\",\"data\":\"2026-11-19\"}",
+     "name": "consultar_politica"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqQBCqEBAVjVB3tN8AHeAjzdV532v3dTIqwtsfrCN6vrCth/f8JZmoFlMKJHvzXn8qPJl4KLVZOrhjjSA7JOhFnMzrMw6iY6uvJkghUUJeNpsMWWuzuMcNSg6rVNZe4KHtlDTAYqrI54SABt6IFF+CtIH4+WHVaCkPNgqrP+eOegLgenwoe6pwMR6nG6CN9W3ivtOCLvTqwU4GaNnvcTicyLRXe61nY="
+     }
+    }
+   }
+  ]
+ },
+ "tokens_entrada": 1603,
+ "tokens_saida": 35
+}

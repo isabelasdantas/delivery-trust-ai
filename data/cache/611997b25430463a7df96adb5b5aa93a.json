@@ -1,0 +1,22 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_1172570479873301213",
+    "function": {
+     "arguments": "{\"data\":\"2026-11-12\",\"tema\":\"cupons\"}",
+     "name": "consultar_politica"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqQBCqEBAVjVB3tsoi0O0nQyZPPbcipLZrGLU22nM5m8SJzf85cgmfoFy7If86DN9cXdLBRp74qOXk47uo/FrivCqkIeMwQSKGl7uEZrNUsJBj1FIvWV9pbodfx0IRlednWjJg1ZpKPuekTTl5I+04cSUeSMp4DEIvw4cDmBiKSM2yJlagzEXcLZx9Ev7yXiHF8ewYCkHHMd1pf9dNCHvk2fI7jINLU="
+     }
+    }
+   }
+  ]
+ },
+ "tokens_entrada": 1624,
+ "tokens_saida": 34
+}

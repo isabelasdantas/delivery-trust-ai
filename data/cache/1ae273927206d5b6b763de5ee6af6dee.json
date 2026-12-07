@@ -1,0 +1,38 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_13279317895670686816",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P02\"}",
+     "name": "consultar_pedido"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqMBCqABAVjVB3v9TG/kxzQIj2C5pbcB8ZuXVkdOEMwpZGgM+T+/jPGPPzMXS7VaM3Nqhz+vnt0aD5CirUPdrA3S4cOyWJsQJ5vCRzxR/nFZUA5cvuCkjvFi8FQ6IhiC2/Yq+39hgFHld68KoYOPbET3e4PUJCTkivaCFvhSa8+bZnD4jHcKu3ekPSceG+HUWYkYc7OglMR1g/OwyyCCXrpqJZcGpg=="
+     }
+    }
+   },
+   {
+    "id": "call_13279317895670689545",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P02\"}",
+     "name": "conferir_total"
+    },
+    "type": "function"
+   },
+   {
+    "id": "call_13279317895670688178",
+    "function": {
+     "arguments": "{\"data\":\"2023-11-15\",\"tema\":\"taxas\"}",
+     "name": "consultar_politica"
+    },
+    "type": "function"
+   }
+  ]
+ },
+ "tokens_entrada": 1063,
+ "tokens_saida": 77
+}

@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O total cobrado foi de R$ 41,98, composto pelos itens (R$ 32,00), taxa de entrega (R$ 7,99) e taxa de serviço (R$ 1,99). Conforme a política vigente, a taxa de serviço é um valor fixo de R$ 1,99 por pedido, cobrada separadamente da taxa de entrega.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3uRPGE9ZkoCZzMON/Uocb6K4NFtJP8d6NOTcC7gcbnu4fWz7fhoRhVdXHXnCU1T27pyPAQpYdk03I0eM00NDdmUvXF/uhRr/LYVDV8bU5GoSTFeM5r2fc++Nmv5QWFc1W3+v/6ztJviHzUnMq4iqWLrJaNu9Asl/o8mEQ3F8hFvr9iGScDtE6TFUpz24lJwctPK8qjEukWYQ3GwxQ=="
+   }
+  }
+ },
+ "tokens_entrada": 1734,
+ "tokens_saida": 103
+}

@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Notamos que o valor cobrado foi de R$ 62,98, enquanto o checkout mostrava R$ 59,98, gerando uma diferença de R$ 3,00. Pode ter havido uma divergência na cobrança final em relação ao resumo do pedido. Seu caso foi encaminhado para uma revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sVARUUR4K9rIdSIilvBbCHG1Kabt3huq1L+c1Pcc1LJhJ3WEF0A+uT7CRR0WG18Oojti1VVVCEJgyQdqc3MqGgFRRb4B5AXeXgGZwkp1iL9iUj8sMwqtLPbfi61/xJsPX/dwbagNIbZppB7Hz1BSQttW3yRRgpq9vsVU+iMMneyxHWr2gOIcFnOUyuFGsvwEIf+LZZXIJCwg0zPDo="
+   }
+  }
+ },
+ "tokens_entrada": 1638,
+ "tokens_saida": 91
+}

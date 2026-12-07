@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Como assinante do Clube, o pedido P06 atingiu o subtotal de R$ 60,00 e pode ter direito ao frete grátis conforme a pol\\u00edtica vigente em 15/11/2026, mas houve a cobran\\u00e7a da taxa de entrega de R$ 7,99. Encaminhamos o seu caso para revis\\u00e3o humana verificar se houve diverg\\u00eancia.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3u7MXwn42T93GjhSh2y8QS2iYu2YQ9JGSXETJBKLcbV6r6XPmQbW7AqkcK1x/AR6yOYryzRmC1gpJU+2ckCce7FCX231xjajIZegU4uNMjlWojqXUiC3VYbrjxqr0GadcuMA4GnMSzDW96K5uuERcVYwQaQvRvFNSgDNnm7XXzK7C5K454UeP4qQbRj4qBis11K3xOEs5rBqvY4MW8="
+   }
+  }
+ },
+ "tokens_entrada": 1809,
+ "tokens_saida": 128
+}

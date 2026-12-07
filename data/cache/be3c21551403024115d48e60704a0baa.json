@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor total cobrado foi de R$ 54,98, incluindo R$ 7,99 de taxa de entrega. Conforme a Política do Clube v2 vigente na data do pedido, o frete grátis é aplicado apenas em pedidos com subtotal a partir de R$ 50,00, e o seu subtotal foi de R$ 45,00.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3uPA194p4lVLt6G7KG8gd45/Hmqqx8/irS9kx3wr9TKGFdWVQQ6jrL1Q1fljhCoo7IakYHwlHLXX6Hm2VmxQ3d2V1PIwSeOCmp11YDd+oRm1cNwGq8qKbE5dqbC6LwdiNYoNYxaE/I9ZFReq+E5QtkAGLlQ0LRt1zliwqycK+7pPuYv4kDycFXpAJlsKhEiaAuIN3cKGOIxpJAGBA=="
+   }
+  }
+ },
+ "tokens_entrada": 1767,
+ "tokens_saida": 100
+}

@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"inconclusivo\", \"explicacao\": \"Não foi possível detalhar completamente todos os valores deste pedido devido à ausência de informações sobre as taxas. O total cobrado foi de R$ 28,00, correspondendo ao item Prato feito, mas faltam dados para conferir o cálculo final.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3t1lng3eCacKVQf9g4YK7p+QzHqM9+YhK1WJV0q35WcsLy7ggMiID0VoAHlf1JkYHhQJOeEGNX9mcGFb2nbNCRr1Xoj0EhhV6uGoYhwVCbm8WO4w9C5coyJAJKaMR9T6mFSDVuoKJcDE2O0re1Rtoby5eWJXvYkoDrB2vobH17oSQipJ0HGyirGySXQwrT6Dy28Jp9+z4jvxXNmfd8="
+   }
+  }
+ },
+ "tokens_entrada": 1419,
+ "tokens_saida": 71
+}

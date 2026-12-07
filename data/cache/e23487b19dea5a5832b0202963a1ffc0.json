@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "```json\n{\"status\": \"possivel_divergencia\", \"explicacao\": \"Notamos que o valor cobrado foi de R$ 62,98, enquanto o valor esperado no checkout era de R$ 59,98, gerando uma diferença de R$ 3,00. Pode ter havido uma divergência na cobrança, por isso o caso foi encaminhado para revisão humana.\"}\n```",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3vPfgm/uT8gNjPm4K0nXd+RKCRWVEcnG3+iLAwVZFr3a+dt4Pgu5VFAkVKfHgbcduGGBv4NPawhhyJwyXiO7UVhT1F07CuhVSfpPbuvBkwvr/uBkD+V/aWQBeUuZvL0cjk3oknT0TCmYbtZvy/Mj6vuaTXXOZZCq3K/F0xsMPWu1gkR87ekyesXnNoOfJtSoIGYLsNTX+PTeSGl/g=="
+   }
+  }
+ },
+ "tokens_entrada": 1473,
+ "tokens_saida": 93
+}

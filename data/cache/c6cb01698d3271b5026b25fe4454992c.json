@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"O valor cobrado de R$ 52,88 pelo pedido P12 cancelado está pendente de reembolso há 12 dias. Conforme a política vigente, o prazo para reembolso é de até 7 dias corridos, então pode ter havido atraso e o caso foi encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3u5tTH25v3PZsB8BNfkugeQu2QnMpo9j05/elnYyqyN3P3U8+Of51QPg+onPuIOtLivQs+AMSPFUnfq/vQXRaE6CF4IcMIVdcoOiODEL3UcSm9yT/GnbL8CAJ+ocWysRNpT/jwMYoEAHjEQ0E8FvyChcVVELnN/lhc5vOhT/81v+48j5Ite8kq7u0sP+3qb8D8TmzM6W4bYpEj7YA=="
+   }
+  }
+ },
+ "tokens_entrada": 1755,
+ "tokens_saida": 85
+}

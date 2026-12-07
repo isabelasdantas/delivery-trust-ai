@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O total cobrado foi de R$ 39,98, somando os itens, a taxa de entrega e a taxa de serviço. O cupom FRETE5 não aplicou desconto porque sua validade era até 31/10/2026, e o pedido foi realizado em 12/11/2026. A política de cupons estabelece que eles valem apenas dentro do período de validade.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sEROst1/xtGP+EIMY7IHocyMpRQmtEiHqWEKHZ0LDE+VUeXKriTqZc3xAFx0nSOPJpcBLG7qMdIB0z6xRLKvRNfqIe3365zSK4ot6j74v2a3haUe62wxhIasOa8fPWUeFQLcWFFgWbigG8SqsOOLwYYYxq9A5PeUaiJpKBDXl7uIvGBVj57UeM8JkmSZd0Io1dh2k2AuTFyUkrZ1g="
+   }
+  }
+ },
+ "tokens_entrada": 1781,
+ "tokens_saida": 110
+}

@@ -1,0 +1,46 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_7498772891612268929",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P13\"}",
+     "name": "consultar_pedido"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqQBCqEBAVjVB3sW3htY5Dy6ZHIhJX7WvzrBKToDWr5gmN1PytWulU38NNOGvrmuIqte0ezEvlrzAxLmRBGhceiOteKQNs12uaiSYLKhRZElwo2WdPXUXXmCA/VwbqDIdkgK2VeKZ/L0fjBPyj83d3IFYOe8jG2w/ShPFylK8bfW5qVVJOwqJR/IqHkV9uFsC82XKMTGtwNQblhSlqBp2KcvLchPEl4="
+     }
+    }
+   },
+   {
+    "id": "call_7498772891612269036",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P13\"}",
+     "name": "conferir_total"
+    },
+    "type": "function"
+   },
+   {
+    "id": "call_7498772891612269143",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P13\"}",
+     "name": "verificar_reembolso"
+    },
+    "type": "function"
+   },
+   {
+    "id": "call_7498772891612269250",
+    "function": {
+     "arguments": "{\"tema\":\"reembolso\",\"data\":\"2023-11-15\"}",
+     "name": "consultar_politica"
+    },
+    "type": "function"
+   }
+  ]
+ },
+ "tokens_entrada": 1052,
+ "tokens_saida": 101
+}

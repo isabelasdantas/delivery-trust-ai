@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor cobrado de R$ 48,98 está correto e confere com a soma do subtotal dos itens de R$ 39,00 (que inclui o hambúrguer de R$ 35,00 mais o adicional de R$ 4,00), a taxa de entrega de R$ 7,99 e a taxa de serviço de R$ 1,99. Conforme a nossa política de taxas, o preço do cardápio não inclui taxas e o total considera o subtotal acrescido das taxas de entrega e serviço informadas no checkout.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sE6ezOJdkKAHrnWkkI+MN6NBri2N1de2ICNyv+QjZcNIILp9IxBw0C2mLt7IP3ZdZN4tP6em57Mc4FJYaxHJ7lWGvBgC60U1g6327xz4708tRodQZcVBHWgT7RWwYEYpyTZrsWTF75bqCM0PuWTBK0mZBdIydSdf+G1ZEj7SAkRikEjc7f+YeefIT7Mwb9X1WUOLp0+l41NZKuyAM="
+   }
+  }
+ },
+ "tokens_entrada": 1726,
+ "tokens_saida": 141
+}

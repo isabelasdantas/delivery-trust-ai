@@ -35,7 +35,7 @@ um cupom vencido, ignorou a quantidade de um item e não cruzou assinatura, pol�
 Em 5 casos ele acertou o status **com a conta errada**.
 
 **Extração da intenção do cliente** (saída estruturada com Pydantic): 20/20 no conjunto de
-desenvolvimento e **79/80 em frases inéditas** do conjunto de teste, incluindo 5 tentativas de
+desenvolvimento e **79/80 em frases inéditas** do conjunto de teste, incluindo 4 tentativas de
 *prompt injection* classificadas corretamente.
 
 > São conjuntos pequenos, montados para este projeto. Os números mostram o comportamento nesses casos,

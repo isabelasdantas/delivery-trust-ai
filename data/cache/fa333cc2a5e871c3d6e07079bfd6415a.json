@@ -1,0 +1,22 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_18365007493452093920",
+    "function": {
+     "arguments": "{\"tema\":\"taxas\",\"data\":\"2026-11-21\"}",
+     "name": "consultar_politica"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqMBCqABAVjVB3vyqH0LYA5sQDfeOhhF4BIly5fIqwdurF/sV6yb5A6AJ5rB9W9YjMkD9BBsZWflKxX5YCayUA7YvdpTqep/axQLdyibZUZ4UbgH2Hpyxzm5NjXn1sAGQMXVxEImZfcMftNuvqehrPYuuv2uN25u7s8rgFex0jydPkdt3JUsBlQrvXnc1uTYYUYdn+PIHpah+y4I+GC+MiKoFDeMoA=="
+     }
+    }
+   }
+  ]
+ },
+ "tokens_entrada": 1489,
+ "tokens_saida": 34
+}

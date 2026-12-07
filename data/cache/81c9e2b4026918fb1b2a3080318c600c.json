@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor total cobrado foi de R$ 51,98 e o reembolso está dentro do prazo de 7 dias corridos estabelecido pela política, contando atualmente 3 dias decorridos desde a solicitação.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vYX2UGXmzzJZ/H8SUfbdCzuYE3DUoUsyqnBcElc7mocBXuRgdILXiPUkjNl71noE9RPfzO2z1dK+XnBWhpxj3uorc3ujCJfvC02q2Kps9BGp2TgZycn8dAh7n9xiLkb2WGi2ixvrhSJV5qwWheteiXME6OPwNjUPTJb2pOv3YJ7uW48Xdx+Rc0BfrL7fg7mnNfZfrklYCHaAdMmJg="
+   }
+  }
+ },
+ "tokens_entrada": 1742,
+ "tokens_saida": 60
+}

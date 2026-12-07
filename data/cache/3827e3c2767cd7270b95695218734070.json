@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"O reembolso de R$ 52,88 do pedido P12 está pendente há 12 dias, ultrapassando o prazo de 7 dias previsto na política de reembolso. Pode ter havido um atraso no processamento do estorno, e o caso foi encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vsnIxbugVIqOI7mfwEgkH1l0wwlox9aKhfw7Q64bYfvfvBwWuDaAlaP7I6CJHEi6Xcn9wntz6qnaGBbFXYxC1SZ79vjKjfYjLMUjFr1yy9m0br/jkL+kJhW6V9N42UkzA+qnjJIuvZFXiz1l4XDZQwLNXMTJHNLmZBULzdCFdaSdG4+lxMSRKnCH8qaZDIPeTyENsMXeo8m+uzOwo="
+   }
+  }
+ },
+ "tokens_entrada": 1751,
+ "tokens_saida": 82
+}

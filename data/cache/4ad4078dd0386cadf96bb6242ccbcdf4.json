@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O reembolso no valor de R$ 51,98 já foi solicitado e está dentro do prazo de até 7 dias corridos estabelecido pela política de reembolso. Até o momento, passaram-se 3 dias desde a sua solicitação. Se o prazo for ultrapassado, o caso será encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sXySOuae71ksWt7eTlSIU67lVHLoDTPURRHQvTP3XTuKsmLEHcH3PSxPGN48f7H2V54PdS86f+ZYQHpNGaPuC4vkRAgx711I4I9l595+2hPorub+4+7pnFfONb0PXUMrJIt+t/q76frJ8GfDPJpUpDmj7e0mwr8Xw95iuXfS8zKJaVVUV3TocyhkGn6UXel0Ukgr6Bcflc1J1Ij9E="
+   }
+  }
+ },
+ "tokens_entrada": 1819,
+ "tokens_saida": 83
+}

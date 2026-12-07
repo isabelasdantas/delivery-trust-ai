@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor cobrado de R$ 41,98 está correto, pois inclui o subtotal dos itens de R$ 32,00, a taxa de entrega de R$ 7,99 e a taxa de serviço de R$ 1,99. Conforme a política de taxas, o preço exibido no cardápio contempla apenas o item e não inclui as taxas calculadas no checkout.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sbVUTUgNRXfR7XsEzlOf9TnxtNrZ1WuvtP7N5saUpo5G0BLEeZWlXMEx7YbfJHSVV07R1YkQQRA8/doczaV55fio8PynATZjQa/CCQ1AVylK8EIdmRxaiX9wXGpi5fC8785oa17RR1ElrEJt8kj7byAV9OJi0kJPPjHvrvGVH8z0o8Zgltnqvk+VD2OizPNsoLAWBcTMppGZygBcc="
+   }
+  }
+ },
+ "tokens_entrada": 1667,
+ "tokens_saida": 103
+}

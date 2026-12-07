@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O cupom FRETE5 não foi aplicado porque sua validade era de 01/01/2026 a 31/10/2026, enquanto o seu pedido foi realizado em 12/11/2026. O total cobrado foi de R$ 39,98, valor que confere corretamente com os itens e taxas do pedido sem o desconto.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vk8eliOY3peePPenCxwed7qSckLrh0xmuDLGOvifp6+fPryaXHS//Rp7ZJR+YaE8XhHMpUaE984uPILWBVOJzUQMrr4Z/jkxgF1jl5k8lPh0viZ/pV5awDvfWkR3p+1Sj8jNibWDX9rM4QjPEYO+eTMqBjwKq8kFxkyr49cA4k+CLWai5FITis28kOWn1I8k0GY1ndzYDa+PVupqk="
+   }
+  }
+ },
+ "tokens_entrada": 1780,
+ "tokens_saida": 104
+}

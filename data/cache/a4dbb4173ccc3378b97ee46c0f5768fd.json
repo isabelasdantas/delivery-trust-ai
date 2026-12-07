@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Pode ter havido uma falha na aplicação do seu cupom BEMVINDO10, que dava direito a um desconto de R$ 8,00 no subtotal de R$ 80,00, mas o desconto aplicado foi de R$ 0,00. Segundo nossa política, cupons válidos que não foram aplicados devem ser encaminhados para revisão. Seu caso foi enviado para análise humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqMBCqABAVjVB3s4t5eMPZyS0hFHTwm/godeS8Jelr5vV1LvZqm3cIbkvripi8Ib+KoNXyTB82/jL1yQeRFx2fNOIJM7g6yi2QHhCrmqcGK4mrGPHBVNeqpR/Z02eHyEQQ6mVddnqIYF7y0+e1xbu2St5RFCn693AajamlxjmXXlNo5pfNbl08OV3ZvjdfEOWa9Lzk6O7iSTVjvj/a3nuqbNKng6og=="
+   }
+  }
+ },
+ "tokens_entrada": 1793,
+ "tokens_saida": 109
+}

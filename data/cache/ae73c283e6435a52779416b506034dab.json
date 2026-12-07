@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor cobrado foi de R$ 55,88, que corresponde ao subtotal da pizza de R$ 45,90 somado à taxa de entrega de R$ 7,99 e à taxa de serviço de R$ 1,99. Conforme a política de taxas, o preço do cardápio não inclui taxas e o total considera os itens acrescidos da entrega e do serviço.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vlZqtzEQsYSyQPVrBhPGnFEoeBEc4OEC80icFiIPJwMWQh4PL/alxdk803UiRtAZ5dTp4GYAkXErBBjQUl/mEwuQZQc+YpyN3IPJjCyA5ZE6SCWucHfhKeorM+l+C2QYpwHFuFDxkXAPvfVrCdtoXr4DucSmmAVWfFbpKDIISkB0v7kxUtCmofrzx9Pf6XcefySdy9AhuaAft2AUU="
+   }
+  }
+ },
+ "tokens_entrada": 1646,
+ "tokens_saida": 104
+}

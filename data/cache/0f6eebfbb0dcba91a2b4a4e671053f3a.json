@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Parece que o item 'Sobremesa' no valor de R$ 12,90 foi cobrado, mas consta como não entregue no pedido P11. Pode ter havido uma divergência e seu caso foi encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3sTyWljnXSUD0xlyvXSkEkKZOmuwOILsBBHc06gOcAxB5kASTgJJzfi1GKj2dh9WWFe4qqlns5tXgYhXowbZWMWFuR/b79JUXPGi5BoxZDQorCF4bCi+bZOE3l3vL+zXiuTOm8gztBZUL4zMY7YxSAx+rctQfZDb+W/9dHNIE1dber2QOxpordHIFsvu9eCinrRvzlSfMYaAQbqOx4="
+   }
+  }
+ },
+ "tokens_entrada": 1506,
+ "tokens_saida": 72
+}
