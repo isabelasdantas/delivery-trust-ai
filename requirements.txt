@@ -3,4 +3,4 @@ pytest
 python-dotenv
 openai        # SDK compatível com Gemini e Groq
 pydantic
-streamlit
+streamlit>=1.67,<2   # app.py usa st.iframe (testado na 1.67)

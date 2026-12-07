@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"inconclusivo\", \"explicacao\": \"O pedido P13 foi consultado e o total cobrado de R$ 51,98 confere com os itens e taxas, mas a reclamação enviada foi sobre a qualidade da comida (comida fria), o que não se refere a divergências de cobrança.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3uW7dUgiCrK4Yih8BVTA5tdr5cPD+V8EG6WUJQCMVIGj6OhKGcul8o+QX0PQ3uLsc9zie5qY6jyR67F9ePMjC9naVlXk0StWjwyiUfWyLZunAiWgNUkmJC06+iJYcHcMKHq5RNtY13eOB/70aaF0XRLOk6j/L7cUajKNcl5CJggGO1fhGRa98VRUNwjwRpElNxfr0NC2plqbepzvXw="
+   }
+  }
+ },
+ "tokens_entrada": 1471,
+ "tokens_saida": 76
+}

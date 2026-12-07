@@ -16,7 +16,6 @@ import sys
 from pathlib import Path
 
 import streamlit as st
-import streamlit.components.v1 as components
 
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "src"))
@@ -365,8 +364,9 @@ def tela_timtim():
 
 if estado.rolar:
     estado.rolar = False
-    components.html("<script>setTimeout(() => { const t = window.parent.document.querySelector('.block-container');"
-                    " if (t) t.scrollTo({top: t.scrollHeight, behavior: 'smooth'}); }, 300);</script>", height=0)
+    # Script fixo (sem texto do usuário ou da IA): rola a "tela" do celular até a resposta nova.
+    st.iframe("<script>setTimeout(() => { const t = window.parent.document.querySelector('.block-container');"
+              " if (t) t.scrollTo({top: t.scrollHeight, behavior: 'smooth'}); }, 300);</script>", height=1)
 
 # ---------------- barra de 5 abas, fixa embaixo (como na ideia D) ----------------
 ativa = "timtim" if estado.tela == "timtim" else "pedidos"
