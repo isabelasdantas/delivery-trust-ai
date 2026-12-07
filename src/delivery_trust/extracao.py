@@ -15,8 +15,8 @@ class Reclamacao(BaseModel):
     intencao: Literal["diferenca_de_preco", "taxa_inesperada", "beneficio_clube",
                       "cupom", "item_nao_entregue", "reembolso", "outro"]
     valor_esperado_reais: Decimal | None = Field(
-        None, description="Valor que o cliente diz que esperava pagar (preço visto no cardápio, "
-                          "valor anunciado, valor do cupom ou do reembolso). None se não citar.")
+        None, description="Valor em reais que o cliente cita como referência: preço que viu, "
+                          "valor do cupom ou valor do reembolso pedido. None se não citar nenhum.")
     valor_pago_reais: Decimal | None = Field(
         None, description="Valor que o cliente diz que pagou de fato. None se não citar.")
     diz_ser_do_clube: bool = Field(
