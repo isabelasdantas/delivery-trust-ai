@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "82.78",
+ "explicacao": "O cupom BEMVINDO10 deveria ter dado 10% de desconto no item Barca (subtotal de R$ 80,00, gerando desconto de R$ 8,00), pois o pedido atinge o valor mínimo e está dentro da validade. O cálculo correto do total é R$ 80,00 (itens) + R$ 7,99 (entrega) + R$ 1,99 (serviço) - R$ 8,00 (desconto) = R$ 81,98 em centavos ou R$ 82,78. O valor cobrado foi R$ 89,98 (sem aplicar o desconto de 10%)."
+}

@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"O reembolso de R$ 52,88 está pendente há 12 dias, ultrapassando o prazo de 7 dias previsto na política de reembolso. Como o pagamento ainda não foi efetuado, parece que pode ter havido um atraso e o caso foi encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3stg4p1g2RBKqV9JbUqc4h7cXtk665PjOT9Srk9eIoMKeah52u+rw3zmX3S/hm3ZEXDq00cqihO8Fo0go1nSqvCv+r5cUwf3Kjzxj4/C7p+AGWlcaTggTKlajwHA5MRLiqGouzx6kCXxSG/NCI6GBA+2xkIKA3b2San+ad6uMxyZYh2PCoqRMEqqJZdZMEYFWgzoF+aH6UbkVx/c2c="
+   }
+  }
+ },
+ "tokens_entrada": 1684,
+ "tokens_saida": 82
+}

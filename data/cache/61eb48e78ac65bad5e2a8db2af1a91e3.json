@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "52.88",
+ "explicacao": "O pedido foi cancelado e o reembolso de 5288 centavos foi solicitado em 2026-11-19. Considerando a data atual (2026-12-01) e a política de reembolso que estabelece o prazo de até 7 dias corridos, o reembolso está atrasado, caracterizando divergência."
+}

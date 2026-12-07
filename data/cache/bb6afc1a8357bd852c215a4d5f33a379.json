@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"Verificamos o seu pedido P08, no valor total de R$ 69,98, e a taxa de entrega de R$ 7,99 foi cobrada corretamente. Pela política do Clube vigente na data de 18/11/2026, não foi identificada assinatura ativa do Clube para a sua conta, portanto o benefício de frete grátis não se aplica a este pedido.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3ulJDMNiO9miLx0HBniCKVGSw30x4wsMhofwJjSt7Xgk4veaJxFMyoaCX+d6Y76oDgK3dk4GgGLoEUqUGBR/g43uqEaoCE/vEYcKj4TUTPoJ5VhT16+gLh8tUvLf1/23X6wtTlgVpG8SaTZXkdjcXalsR+iuqhF0LiDp51m49GvEej57ngu/ccejpE2UB0gPqMd93f6E64sH5TWJ/k="
+   }
+  }
+ },
+ "tokens_entrada": 1703,
+ "tokens_saida": 107
+}

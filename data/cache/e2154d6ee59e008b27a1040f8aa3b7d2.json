@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "81.98",
+ "explicacao": "O subtotal dos itens é de R$ 80,00, o que atende ao valor mínimo do cupom BEMVINDO10 (R$ 40,00). O cupom oferece 10% de desconto (limitado a R$ 15,00), resultando em R$ 8,00 de desconto. Somando o subtotal (R$ 80,00) + taxa de entrega (R$ 7,99) + taxa de serviço (R$ 1,99) - desconto (R$ 8,00), o total correto seria R$ 81,98, mas foi cobrado R$ 89,98. Como o cupom válido não foi aplicado, o caso apresenta divergência conforme a política de cupons."
+}

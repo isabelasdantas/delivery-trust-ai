@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O total cobrado foi de R$ 54,98, composto por R$ 45,00 de itens, R$ 7,99 de frete e R$ 1,99 de taxa de serviço. A cobrança do frete ocorreu porque, conforme a regra do Clube vigente em 2026-11-20, o frete grátis é aplicável apenas para pedidos com subtotal a partir de R$ 50,00, e o seu subtotal foi de R$ 45,00.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3viU6Epa/sPMT6DjqJdOnnVDWGLl37hkDRpmQuICke/9Ec87QpJG9582wosBSRsC77thGjC17tMO0l6uYweXHedOa+P1qzwzJlhHgIt+qlIjSbc+zjRoMUyM2iCmyn6GFzGnKTdrXXNwY2A01UOLyItUe/BjNLa5ylMgTfUN80SU96K3vFrXpa6++uNm6kUEppJLMh8rGTerjhFf20="
+   }
+  }
+ },
+ "tokens_entrada": 1700,
+ "tokens_saida": 137
+}

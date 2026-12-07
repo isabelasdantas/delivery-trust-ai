@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Parece que a sobremesa no valor de R$ 12,90 foi cobrada no pedido mas consta como não entregue. Encaminhamos o seu caso para a revisão humana verificar o ocorrido.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3utnOHNfJE0nsSQLfB8rj05dSgxmyexQk2Z0OHzJRCsNvG1wNh90gScktqzevBNSAXy8mwj+68rA507FatG/9rB6JKq+ga1EvqAQyB2JlIwCmeDe2FvjCm47m9caecAYWSUu74n8yN/uKWVWZJx0HvUfZMFwvjmRe0DI/lmy8CsF5MkncWzws6cLbwa5afY+1ZyMFOMUHF75dx/+4Y="
+   }
+  }
+ },
+ "tokens_entrada": 1444,
+ "tokens_saida": 63
+}

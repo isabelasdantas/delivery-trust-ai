@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"Sim, o frete grátis do Clube foi aplicado corretamente no seu pedido P05, ficando no valor de R$ 0,00. O total cobrado foi de R$ 63,99, sendo R$ 62,00 referente à Pizza família e R$ 1,99 da taxa de serviço. Conforme a regra da Política do Clube v2 vigente em 23/11/2026, assinantes têm frete grátis em pedidos com subtotal a partir de R$ 50,00.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3trcqBVvr2YWTvVGTh1we2DwrBlwOrCinkp58hNOHISXcSqHogBLcHE/4OLfLAvg8WQEURiwht28Ln0/z7g7Llemh44RjgyaGJSC5DB/Mfk48W7w+M7qQ5wunH99piumQziRuqbXEinv0OpVg2Vvj/x+XhQ8laHwbfi7iwTMAu+HKLwiy3MCrNdXjHVw2aJ8ocyn9sbWSNjnniS3Pg="
+   }
+  }
+ },
+ "tokens_entrada": 1708,
+ "tokens_saida": 137
+}

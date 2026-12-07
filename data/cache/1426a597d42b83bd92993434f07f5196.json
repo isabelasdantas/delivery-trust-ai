@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "49.88",
+ "explicacao": "O subtotal dos itens efetivamente entregues é de R$ 39,90 (o Combo burger). A taxa de entrega é R$ 7,99 e a taxa de serviço é R$ 1,99, totalizando R$ 49,88. No entanto, o pedido foi cobrado no valor de R$ 62,78, o que inclui indevidamente o item 'Sobremesa' (R$ 12,90) que não foi entregue."
+}

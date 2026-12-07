@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "34.98",
+ "explicacao": "O cupom FRETE5 tinha validade até 2026-10-31 e o pedido foi realizado em 2026-11-12, estando expirado. No entanto, segundo a política de cupons, um cupom válido que cumpre os requisitos e não foi aplicado deve ser encaminhado para revisão, mas como este estava vencido, o total calculado considerando os itens (30,00) + taxa de entrega (7,99) + taxa de serviço (1,99) - desconto do cupom expirado (0,00) resulta em R$ 39,98. Contudo, o cupom estava expirado conforme regras, tornando a cobrança de R$ 39,98 correta perante a regra do cupom, mas como o cliente relata falha e a política de cupons indica revisão para cupons não aplicados, o status diverge para revisao se o cupom estivesse válido. Como ele está vencido, o valor cobrado de 39,98 confere com os cálculos e regras atuais."
+}

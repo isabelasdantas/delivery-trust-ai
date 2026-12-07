@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "52.88",
+ "explicacao": "O pedido foi cancelado em 2026-11-19 e o reembolso total de R$ 52,88 foi solicitado na mesma data. De acordo com a política de reembolso (prazo máximo de 7 dias corridos), o estorno deveria ter sido pago até 2026-11-26. Como a data atual é 2026-12-01 e o reembolso ainda não foi pago, há uma divergência por atraso no estorno."
+}

@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Verificamos que o cupom BEMVINDO10 era elegível e daria um desconto de R$ 8,00 no seu pedido P10, mas ele não foi aplicado no valor final de R$ 89,98. Segundo nossa política de cupons, casos onde o cupom válido não é aplicado devem passar por revisão humana. Encaminhamos o seu caso para a equipe analisar e verificar o ocorrido.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vRTW81jVWZaB5s15nJW5x3Fcj/5HkAdqKvosTjofL1AC1QiBrK2NJ2Z+EEU27pCti4hVqmdyrOpxbPyFTFpXfA0hbsSe0/ku8yv1dC+b81V5kV2V47uDvkpNChFMV6TYIDeYYGE0S59FIS2kPBTDC+ZRv7YrfohLIsxva4EMJhfIvwpedjbRDZdwpxIpiVEQjNLKu0AzWUMGT6H/4="
+   }
+  }
+ },
+ "tokens_entrada": 1727,
+ "tokens_saida": 111
+}

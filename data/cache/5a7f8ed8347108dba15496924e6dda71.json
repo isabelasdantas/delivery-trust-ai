@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor cobrado de R$ 55,88 está correto, sendo composto por R$ 45,90 referentes à pizza grande, R$ 7,99 de taxa de entrega e R$ 1,99 de taxa de serviço. Não há divergência nos valores calculados para este pedido.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vSFKgQSUcBR3J1TCFp4IpWT8TypTzrRmfFo+zDV72Z0pfKMywkBCxAGAjr8OGz1dQfIl4lY7XD19jI8+tGmjta/jj5j5AFDDB1JiEWGK/y+qbIF/oatp3oEvof4dewE8Jyn8ozY4vd5NEKjc9e+uzCQGM3v475fv+K786UpBO1nkoipjR8LRHAbmojJXXoU9QEucWbWX5reqEyY/U="
+   }
+  }
+ },
+ "tokens_entrada": 1418,
+ "tokens_saida": 83
+}

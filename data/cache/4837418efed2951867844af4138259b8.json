@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor cobrado de R$ 48,98 está correto, pois o preço de R$ 35,00 refere-se apenas ao hambúrguer no cardápio. Ao subtotal de R$ 39,00 (que inclui o adicional de bacon de R$ 4,00) foram somadas a taxa de entrega de R$ 7,99 e a taxa de serviço de R$ 1,99, conforme a política de taxas vigente.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3seCr7Mb9/pVCi/Oc3oLT5OjErEnAXMq8l8PdUXYy0UT2y1OKs47CgRwy0oQjVpwUdhFTvoGh2UIWm66ZHshZPPJ9FoxwjVcOMsZLeEeNBDsgCyxzcxlZXe/Ppr1eeUoSe+Vm9v1i608NB6YtH9DdrFa9VrmWFVm+wVRNPCpGaHAg35JhbVcmIAwT4ouNhhAKBbpXG6ffJzjxC9YNk="
+   }
+  }
+ },
+ "tokens_entrada": 1660,
+ "tokens_saida": 120
+}

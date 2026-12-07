@@ -1,0 +1,22 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_18020595706948385402",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P03\"}",
+     "name": "consultar_pedido"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqQBCqEBAVjVB3tw/I5a/DfTlxvbdEwmXr0YEZCCf5kiQor7uWshUQ1aWbjCdlOlzrm2ylrkHGIM3RsladCKsbVVVk61HkGaOlBFRkd0iGQGnhUxfW3DWChIy22XTEBuQ5/pVbbBIhC/eWvzz6NIkTxQToYJYrEbbfhdjVscma8tLKpOtdkhi99ZRdvYUH8SZ/BV68hFxTOE+kEuD1mcMfpiSmjsNBU="
+     }
+    }
+   }
+  ]
+ },
+ "tokens_entrada": 995,
+ "tokens_saida": 21
+}

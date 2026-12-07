@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "52.88",
+ "explicacao": "O subtotal dos itens deveria ser apenas o combo burger (39,90) mais a sobremesa (12,90), totalizando 52,80 em itens. Somando a taxa de entrega (7,99) e a taxa de serviço (1,99), o total seria 62,78. No entanto, o cliente relatou que a sobremesa (12,90) não foi entregue e o pedido foi cobrado integralmente sem o respectivo reembolso registrado, configurando uma possível divergência na cobrança de item não entregue."
+}

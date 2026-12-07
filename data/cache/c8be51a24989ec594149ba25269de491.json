@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O valor total de R$ 51,98 do seu pedido P13 está correto. Como o pedido foi cancelado em 2026-11-28, o reembolso está dentro do prazo e será pago em até 7 dias corridos, conforme a política vigente.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3vfuc1ifNPqbi8eSdH/2TafT0Zb6CkELBXskVrf286L7AnVU0Qd5ItbUb2aDCXg4dnFgeJagetgp40Mw/OED5DsNNkJzzYC6aXrjUIidQ9/0YMZ8DT1Owt6D4ub/kZ0sWYeyScnFQz1iFmJNrwKxa785g578dL5xpaEHc69w3s5ClMS8P4VYVK2+imAbJvnfftvbjeboBtqmcR3gSs="
+   }
+  }
+ },
+ "tokens_entrada": 1675,
+ "tokens_saida": 77
+}

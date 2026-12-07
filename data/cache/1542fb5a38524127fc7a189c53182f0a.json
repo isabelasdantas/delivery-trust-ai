@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "```json\n{\n  \"status\": \"inconclusivo\",\n  \"explicacao\": \"A reclamação enviada não trata de cobranças, portanto não foi possível verificar valores ou regras de reembolso para o pedido P02. Se precisar de ajuda com taxas, cupons ou valores cobrados, por favor informe os detalhes da cobrança.\"\n}\n```",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3v42cO5Pmdv2kbDi26dp9OGVRN1c5vortfjZXGu6jaQElv8SSCCP3QGPOcuKz+eVA/be2N4DqBa0vOwvgT68JDHuPHuOt75dZiKw7x0Z8x/0bMVa2Y152eKIt2oDRXrU+9an4zEx2OF+noLT1OvfzETlHoi7QEx8m5I8KiJ6xMwL/ZokznY0sAlihhRBGjAbtGm2zHqnXdmhquFGTw="
+   }
+  }
+ },
+ "tokens_entrada": 979,
+ "tokens_saida": 78
+}

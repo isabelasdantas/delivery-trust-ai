@@ -1,0 +1,5 @@
+{
+ "status": "possivel_divergencia",
+ "total_calculado_reais": "34.98",
+ "explicacao": "O cupom FRETE5 possui valor de R$ 5,00 e o subtotal dos itens (R$ 30,00) cumpre o pedido mínimo de R$ 25,00. No entanto, o cupom estava expirado em 12/11/2026 (validade até 31/10/2026). Por outro lado, a política de cupons indica que cupom válido que não foi aplicado deve ser encaminhado para revisão, mas neste caso o cupom era inválido por data. Contudo, considerando que a reclamação aponta que o cupom não deu desconto e que o cupom estava vencido mas foi aceito no sistema, há uma possível divergência na aplicação das regras de validade ou no desconto devido."
+}

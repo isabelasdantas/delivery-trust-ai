@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Como assinante com subtotal de R$ 60,00, você tinha direito ao frete grátis conforme a política do Clube, mas foi cobrada uma taxa de entrega de R$ 7,99. Pode ter havido uma divergência, e seu caso foi encaminhado para revisão humana.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3s0f/wY4Snwgu1cwsxi+4ojQf5xRH8wVhEzlQqCGIgXr9VL43kMHWzwdwo/1LRUSliVPwjQZgG7E3EjVeg/RhuDOXy/p/htoDDOTxIo8MomvJ27L7he7R7q4pUFw6hmbva2+0DVyLTW1FZlnWjk/q8O+VFxhuyyivmvrpzzK01Y+U+Yd/H3zdoFJbeiyFHNojougQBYsSsZRGg6rWE="
+   }
+  }
+ },
+ "tokens_entrada": 1817,
+ "tokens_saida": 84
+}

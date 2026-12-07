@@ -1,0 +1,38 @@
+{
+ "mensagem": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "id": "call_3725972758680811264",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P10\"}",
+     "name": "consultar_pedido"
+    },
+    "type": "function",
+    "extra_content": {
+     "google": {
+      "thought_signature": "EqMBCqABAVjVB3uFTqCtgxtoGz7eXcf3B6ktR7KDyaPBV6VuYIP6q4fU5a+iiEXzPXJz321k6KCJY1lWzZYHAkXF0B2yyN44SuDaePykyRVDASBVuLdnQe65Wv/XWDdFZNlcsr7p/cLtoBoBv9JXmRkCnUuFKelwiLoTjWzxN5euN+HWP9AG5o3hr2ePL7OTFzxuIcfqmwJw/Du8BqGxxc/SWIBU6A=="
+     }
+    }
+   },
+   {
+    "id": "call_3725972758680810857",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P10\"}",
+     "name": "conferir_total"
+    },
+    "type": "function"
+   },
+   {
+    "id": "call_3725972758680810450",
+    "function": {
+     "arguments": "{\"pedido_id\":\"P10\"}",
+     "name": "verificar_cupom"
+    },
+    "type": "function"
+   }
+  ]
+ },
+ "tokens_entrada": 991,
+ "tokens_saida": 65
+}

@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"explicado\", \"explicacao\": \"O total cobrado foi de R$ 49,98, somando os itens, a taxa de entrega de R$ 7,99 e a taxa de serviço de R$ 1,99. O frete grátis do Clube exige um subtotal mínimo de R$ 50,00, conforme a política vigente na data do pedido (v2), e o seu pedido teve um subtotal de R$ 40,00.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3tVj80Q5t9p6/gssIuzHGE3FQh7iEASG37ZqXOiE0ItNT0L0dN0xeuDcozWRwn6kQ/sKNTktRfkg+iB3Hfyw/g9rj+YIyvOpOnqjt7kGI8a4FABMaYj1qH6iVxT1pyU0Nbh7mbckAwxtoVH2gr7MQD29XlL3S5FRW3oZ2HO0gljf9VZfvwIUdgS4PGJ/7tMgo35sonBX4tyi3G6bow="
+   }
+  }
+ },
+ "tokens_entrada": 1789,
+ "tokens_saida": 114
+}

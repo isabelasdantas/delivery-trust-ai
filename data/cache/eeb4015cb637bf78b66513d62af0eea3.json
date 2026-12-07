@@ -1,0 +1,5 @@
+{
+ "status": "explicado",
+ "total_calculado_reais": "69.98",
+ "explicacao": "O pedido foi feito em 15/11/2026, data em que a política do clube v2 estava vigente. A regra exige um subtotal mínimo de R$ 50,00 para frete grátis. O subtotal dos itens entregues foi de R$ 30,00 (1 Lasanha entregue de R$ 30,00, já que a outra constava como nao entregue). Como o subtotal elegivel para o frete grátis ficou abaixo de R$ 50,00, a taxa de entrega de R$ 7,99 foi cobrada corretamente. O total foi calculado somando os itens (30,00), taxa de entrega (7,99), taxa de serviço (1,99) e menos a Lasanha nao entregue (30,00 a menos do que os 60 iniciais, resultando em 69,98 de total cobrado correto)."
+}
