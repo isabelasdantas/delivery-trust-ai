@@ -1,0 +1,13 @@
+{
+ "mensagem": {
+  "content": "{\"status\": \"possivel_divergencia\", \"explicacao\": \"Como seu pedido de R$ 60,00 atinge o valor mínimo de R$ 50,00 exigido pela Política do Clube v2, parece que você tinha direito ao frete grátis, mas foi cobrada uma taxa de entrega de R$ 7,99. Encaminhei o caso para uma revisão humana verificar o ocorrido.\"}",
+  "role": "assistant",
+  "extra_content": {
+   "google": {
+    "thought_signature": "EqQBCqEBAVjVB3ucWXLeswk4z2CRYND0Wf4kAOImuLySV7WfbmmdDypUG7Qz8bSGd1ZohgpY+nA1UtPgeRYb8aewlSf1mlfVzBaqk74Y6ourVMq2XmreuJf0WaYd/OGpwm/fqpsDmSpMu5u+vl0Sxns/xL+YhJFs0d8+UmEg9aZ9icJhDrlPFE9PNcXqpRka+qHUQRehakVLylxYTDINkYRDdusgZlQ="
+   }
+  }
+ },
+ "tokens_entrada": 1810,
+ "tokens_saida": 96
+}
