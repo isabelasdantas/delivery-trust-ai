@@ -7,7 +7,6 @@ por código**.
 > Projeto de estudo independente. Pedidos, clientes e políticas são **fictícios**.
 > Não tem relação com nenhuma empresa.
 
-**Demo:** [LINK DO STREAMLIT] · **Vídeo:** [LINK DO VÍDEO]
 
 ---
 
